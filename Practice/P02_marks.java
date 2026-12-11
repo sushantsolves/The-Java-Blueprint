@@ -49,5 +49,7 @@ class marks {
             result = "FAIL";
         }
         System.out.println("result = "+result);
+
+        sc.close();
     }
 }

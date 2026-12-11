@@ -31,6 +31,7 @@ class loops{
         }
         System.out.println("Total = " + total);
         
+        sc.close();
     }
     
 }
